@@ -146,3 +146,7 @@ Released under the [MIT License](LICENSE) · Authored by [Robina Mirbahar](https
 
 ### Official Google Developer Resources
 - [Google Antigravity Documentation](https://antigravity.google/?utm_campaign=deveco_gdemembers&utm_source=deveco)
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/My-antigravity-research-skills/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
